@@ -9,7 +9,7 @@ It keeps children safe without spying on them.
 
 ### [Download the Android app (APK)](https://github.com/bhuvan-somisetty/alphaguard-ai/releases/latest/download/AlphaGuard-AI.apk)
 
-<sub>Android 7.0 or newer, 64-bit phone. Free. Updates arrive inside the app.</sub>
+<sub>Android 7.0 or newer, 32-bit and 64-bit phones. Free. Updates arrive inside the app.</sub>
 
 </div>
 
@@ -20,7 +20,7 @@ It keeps children safe without spying on them.
 
 - **Live map** of each child with saved places (home, school) and arrive, leave and late alerts.
 - **SOS**: full-screen alarm with the child's location, front and back camera pictures, and the nearest police and hospitals.
-- **Screen time and apps**: daily limit, bedtime, per-app limits, lock an app, website filter, install approvals. Every rule change needs the parent's PIN or fingerprint.
+- **Screen time and apps**: daily limit, bedtime, per-app limits, extra time, install approvals. Every rule change needs the parent's PIN or fingerprint.
 - **Check in**: live camera, live screen, live audio, ring the phone, flashlight. The child always sees the request.
 - **DISHA AI**: ask anything about your child from real data, plus daily and Saturday weekly reports (PDF).
 - **Chat and calls**: messages, photos, voice notes, voice and video calls.
@@ -38,6 +38,8 @@ It keeps children safe without spying on them.
 3. Open AlphaGuard and choose **Parent** to create an account, or **Child device** on a second phone and connect it with the parent's QR or 6-digit code.
 
 > The demo server runs on a free plan and sleeps when idle, so the first action after a while can take about 50 seconds.
+>
+> This download is the demo build. App lock and the website filter use an Android accessibility service, which Google Play Protect blocks for apps installed from a browser, so they are left out here and come with the full version.
 
 ## ✦ Built with
 
