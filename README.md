@@ -7,7 +7,7 @@
 **A family safety app for Android, with a parent mode and a child mode in one app.**
 It keeps children safe without spying on them.
 
-### [⬇ Download the Android app (APK)](https://github.com/bhuvan-somisetty/alphaguard-ai/releases/latest/download/AlphaGuard-AI.apk)
+### [Download the Android app (APK)](https://github.com/bhuvan-somisetty/alphaguard-ai/releases/latest/download/AlphaGuard-AI.apk)
 
 <sub>Android 7.0 or newer, 64-bit phone. Free. Updates arrive inside the app.</sub>
 
