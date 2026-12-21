@@ -7,6 +7,9 @@
 **A family safety app for Android, with a parent mode and a child mode in one app.**
 It keeps children safe without spying on them.
 
+> **This repository is only for downloading the AlphaGuard AI Android app.** It holds the APK (in Releases) and these notes.
+> The source code is private and is not in this repository.
+
 ### [Download the Android app (APK)](https://github.com/bhuvan-somisetty/alphaguard-ai/releases/latest/download/AlphaGuard-AI.apk)
 
 <sub>Android 7.0 or newer, 32-bit and 64-bit phones. Free. Updates arrive inside the app.</sub>
@@ -52,6 +55,5 @@ It keeps children safe without spying on them.
 | AI | DISHA on an OpenAI-compatible API (Groq) |
 | Updates | Expo EAS Update (over the air) |
 
-The source code is private. This repository holds the app download and its release notes.
 
 <div align="center"><sub>Built by <a href="https://github.com/bhuvan-somisetty">Bhuvan Somisetty</a></sub></div>
